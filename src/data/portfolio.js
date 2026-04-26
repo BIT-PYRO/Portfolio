@@ -8,7 +8,7 @@ export const personalInfo = {
   location: "Jaipur, Rajasthan",
   linkedin: "https://www.linkedin.com/in/kartik-sharma-923982257",
   github: "https://github.com/BIT-PYRO",
-  resumeUrl: "https://drive.google.com/file/d/1AnLwoeYNfrXsIJpRH7g1lOCMc-AHwems/view?usp=drive_link",
+  resumeUrl: "https://drive.google.com/file/d/1AnLwoeYNfrXsIJpRH7g1lOCMc-AHwems/view?usp=sharing",
 };
 
 export const skills = [
