@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { projects } from '@/data/portfolio'
 
-const categories = ['All', 'Hardware', 'Android']
+const categories = ['All', 'Web', 'Hardware', 'Android']
 
 export default function Projects() {
   const ref = useRef(null)

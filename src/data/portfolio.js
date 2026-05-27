@@ -14,23 +14,27 @@ export const personalInfo = {
 export const skills = [
   {
     category: "Languages",
-    items: ["Python", "Java", "C", "SystemVerilog", "JavaScript"],
+    items: ["Python", "Java", "JavaScript", "C", "SystemVerilog"],
   },
   {
     category: "Frontend",
-    items: ["Next.js", "HTML5", "CSS3", "XML (Android UI)"],
+    items: ["Next.js", "React", "HTML5", "CSS3", "XML (Android UI)"],
   },
   {
     category: "Backend & Database",
-    items: ["Django REST Framework", "Firebase Firestore", "REST APIs", "PostgreSQL", "Redis", "Celery"],
+    items: ["Django REST Framework", "FastAPI", "Firebase Firestore", "Firebase Realtime DB", "REST APIs", "PostgreSQL", "Redis", "Celery"],
+  },
+  {
+    category: "AI & Integrations",
+    items: ["Vapi AI", "Shopify Admin API", "PDF-based knowledge ingestion", "ngrok"],
   },
   {
     category: "Hardware",
-    items: ["FPGA Prototyping & Validation", "Board-Level Integration", "Root Cause Analysis", "RTL Design"],
+    items: ["FPGA Prototyping & Validation", "Artix-7 / Nexys-4 DDR", "RTL Design", "Vivado"],
   },
   {
     category: "Tools & Platforms",
-    items: ["VS Code", "Android Studio", "Vivado", "Render", "GitHub", "WordPress", "Cloudinary"],
+    items: ["Android Studio", "Git/GitHub", "VS Code", "Cloudinary", "Render", "Postman"],
   },
 ];
 
@@ -42,31 +46,49 @@ export const experience = [
     location: "Jaipur, Rajasthan",
     type: "Internship",
     points: [
-      "Built a full-stack product sheet app for jewelry manufacturing: master SKU management, SKU aggregation, multi-stage stock tracking.",
-      "Designed Django REST API with custom serializers; Next.js frontend with dynamic forms, multi-SKU search, and print-ready outputs.",
-      "Implemented smart merge logic for duplicate die entries; integrated Cloudinary media storage and Next.js proxy routing for backend images.",
+      "Built end-to-end inventory and product sheet platform for a jewelry manufacturer, handling 500+ SKUs across multiple product lines with multi-stage stock tracking and aggregation.",
+      "Engineered Django REST API with custom serializers and Next.js frontend with dynamic multi-SKU search, reducing manual catalog preparation time by ~70% compared to prior spreadsheet workflows.",
+      "Implemented smart duplicate-die merge logic and Cloudinary media pipeline; print-ready output generation eliminated the need for separate design tools.",
     ],
   },
   {
     company: "SEMS Welfare Foundation",
-    role: "Website Developer",
+    role: "Web Developer",
     period: "May 2024 – July 2024",
     location: "Jaipur, Rajasthan",
     type: "Internship",
     points: [
-      "Built responsive frontend (HTML/CSS/JS) with Python backend; developed REST APIs for dynamic data retrieval and content updates.",
-      "Implemented form validation, state management, and secure data transmission; debugged production issues and optimized client-server latency.",
+      "Developed responsive website (HTML/CSS/JS + Python backend) with REST APIs for dynamic content management, serving the foundation's public-facing digital presence.",
+      "Identified and resolved a critical form-submission bug causing data loss; implemented client-side validation and secure transmission, reducing error rate to zero in production.",
     ],
   },
 ];
 
 export const projects = [
   {
+    title: "Janki Agent",
+    tech: ["Python", "FastAPI", "Shopify Admin API", "Vapi AI", "PDF Processing", "ngrok"],
+    period: "Mar – May 2026",
+    category: "Web",
+    desc: "Built AI-powered voice support backend for jewelry brand operations; REST APIs handle FAQ retrieval, order lookup, COD confirmation, and human-agent transfer workflows integrated with Vapi voice agents.",
+    github: "https://github.com/BIT-PYRO/Janki-Agent",
+    featured: true,
+  },
+  {
+    title: "Taskify",
+    tech: ["Next.js 14", "TypeScript", "PostgreSQL", "Prisma", "NextAuth.js", "Tailwind CSS"],
+    period: "2026",
+    category: "Web",
+    desc: "Full-stack team task manager with role-based auth (Admin/Member), per-project Kanban boards, live unread notification polling, and multi-step resignation workflow; deployed on Railway.",
+    github: "https://github.com/BIT-PYRO/taskify",
+    featured: true,
+  },
+  {
     title: "Lightweight Hashing Algorithm on FPGA",
     tech: ["SystemVerilog", "C", "Vivado", "PuTTY"],
     period: "Aug – Dec 2025",
     category: "Hardware",
-    desc: "Lightweight cryptographic hashing module for low-power IoT devices. Covered the full FPGA cycle: RTL design, synthesis, validation, and board bring-up. Verified real-time outputs via PuTTY serial monitoring and test-driven validation.",
+    desc: "Designed and synthesized a lightweight cryptographic hashing module targeting low-power IoT constraints; completed full FPGA cycle from RTL through board bring-up on Nexys-4 DDR and validated outputs via PuTTY.",
     github: "",
     featured: true,
   },
@@ -75,7 +97,7 @@ export const projects = [
     tech: ["SystemVerilog", "Vivado", "UART", "PuTTY"],
     period: "September 2025",
     category: "Hardware",
-    desc: "Hybrid PRNG using a 32-bit Galois LFSR with entropy injection on Nexys-4 DDR (Artix-7). Includes RTL design, synthesis, timing verification, and UART hex output. Board-level debugging via LED feedback.",
+    desc: "Implemented hybrid 32-bit Galois LFSR with physical button entropy injection on Artix-7; verified randomness quality and timing via UART hex output and LED feedback.",
     github: "",
     featured: false,
   },
@@ -84,17 +106,17 @@ export const projects = [
     tech: ["Java", "XML", "Firebase Firestore", "Google Location APIs", "Android Studio"],
     period: "Nov 2024 – Apr 2025",
     category: "Android",
-    desc: "GPS geofencing system for automated hostel attendance using virtual campus boundaries — eliminating manual warden office visits. Features role-based auth (Student/Warden), Firestore attendance schema, and real-time backend sync.",
-    github: "",
+    desc: "Android app automating hostel attendance via GPS geofencing for 200+ students; role-based auth, virtual campus boundary engine, and real-time Firestore sync deployed at university hostel.",
+    github: "https://github.com/BIT-PYRO/unifence",
     featured: true,
   },
   {
     title: "Aapadha Sahayog",
-    tech: ["Java", "XML", "Firebase", "REST APIs", "Android Studio"],
+    tech: ["Java", "XML", "Firebase Realtime DB", "REST APIs", "Android Studio"],
     period: "Jan – Jun 2025",
     category: "Android",
-    desc: "Disaster management Android app with real-time SOS alerts, incident reporting, and role-based workflow for citizens and authorities. Built on Firebase Realtime Database with external location/emergency APIs and secure input validation.",
-    github: "",
+    desc: "Disaster management Android app with real-time SOS alerts and incident reporting; integrated Firebase Realtime Database with location/emergency APIs and reliable offline-friendly persistence.",
+    github: "https://github.com/BIT-PYRO/aapadha-sahayog",
     featured: true,
   },
 ];

@@ -3,8 +3,8 @@ import { useEffect, useRef } from 'react'
 import { personalInfo, education } from '@/data/portfolio'
 
 const stats = [
-  { label: 'Projects Built',    value: '4+' },
-  { label: 'Tech Stacks',       value: '5+' },
+  { label: 'Projects Built',    value: '6+' },
+  { label: 'Tech Stacks',       value: '6+' },
   { label: 'Years Coding',      value: '3+' },
   { label: 'City Lead Role',    value: '1' },
 ]
